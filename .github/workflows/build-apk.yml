@@ -43,6 +43,9 @@ jobs:
 
       - name: Ustaw Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          # domyslny pakiet 'tools' nie istnieje juz w nowych cmdline-tools
+          packages: platform-tools
 
       - name: Zainstaluj Android SDK 35
         shell: bash
